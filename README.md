@@ -27,30 +27,30 @@ A sophisticated, modular command-line calculator built with Python. This applica
 ## Setup & Installation
 
 **1. Clone the Repository**
-Using the SSH key you configured:
-```bash
-git clone git@github.com:Aniket-NJIT/enhanced-calculator-application.git
-cd enhanced-calculator-application
+Clone the repository and change the directory:
+    ```bash
+    git clone git@github.com:Aniket-NJIT/enhanced-calculator-application.git
+    cd enhanced-calculator-application
 ```
 
 **2. Create and Activate Virtual environment**
 
 - Mac/Linux
-```bash
-python -m venv venv
-source venv/bin/activate
-```
+    ```bash
+    python -m venv venv
+    source venv/bin/activate
+    ```
 - Windows
-```bash
-python -m venv venv
-vevn\Scripts\activate
-```
+    ```bash
+    python -m venv venv
+    vevn\Scripts\activate
+    ```
 
 **3. Install Dependencies**
-Install the required third-party packages:
-```bash
-pip install pandas python-dotenv pytest pytest-cov
-```
+Install the required packages:
+    ```bash
+    pip install pandas python-dotenv pytest pytest-cov
+    ```
 
 **4. Environment Configuration**
 The application uses the dotenv library to manage environment variables.
@@ -59,24 +59,24 @@ Create a file named .env in the root directory of the project and add your prefe
 
 ## Usage Instructions
 To launch the calculator's interactive REPL, run the following command from the root directory:
-```bash
-python -m app.calculator_repl
-```
+    ```bash
+    python -m app.calculator_repl
+    ```
 
 ### Calculating
 Enter calculations using the format: <Number> <Operator> <Number>
 
-Addition: 5 + 3
+1. Addition: 5 + 3
 
-Subtraction: 10 - 4
+2. Subtraction: 10 - 4
 
-Multiplication: 6 * 7
+3. Multiplication: 6 * 7
 
-Division: 20 / 4
+4. Division: 20 / 4
 
-Power/Exponent: 2 ^ 3
+5. Power/Exponent: 2 ^ 3
 
-Root: 16 root 2 (calculates the square root of 16)
+6. Root: 16 root 2 (calculates the square root of 16)
 
 ### REPL Commands
 Type any of the following commands directly into the prompt:
@@ -103,12 +103,12 @@ Type any of the following commands directly into the prompt:
 This project utilizes pytest for unit and parameterized testing, boasting 100% branch and line coverage.
 
 Run the test suite:
-```bash
-pytest tests/
-```
+    ```bash
+    pytest tests/
+    ```
 
 Run the test suite and generate a coverage report:
-```bash
-pytest --cov=app tests/
-coverage report -m
-```
+    ```bash
+    pytest --cov=app tests/
+    coverage report -m
+    ```
