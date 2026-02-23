@@ -1,0 +1,21 @@
+# Environments
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Application Data
+*.csv
