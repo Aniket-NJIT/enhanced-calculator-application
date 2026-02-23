@@ -28,9 +28,10 @@ A sophisticated, modular command-line calculator built with Python. This applica
 
 **1. Clone the Repository**
 Clone the repository and change the directory:
-    ```bash
-    git clone git@github.com:Aniket-NJIT/enhanced-calculator-application.git
-    cd enhanced-calculator-application
+
+```bash
+git clone git@github.com:Aniket-NJIT/enhanced-calculator-application.git
+cd enhanced-calculator-application
 ```
 
 **2. Create and Activate Virtual environment**
@@ -48,9 +49,10 @@ Clone the repository and change the directory:
 
 **3. Install Dependencies**
 Install the required packages:
-    ```bash
-    pip install pandas python-dotenv pytest pytest-cov
-    ```
+
+```bash
+pip install pandas python-dotenv pytest pytest-cov
+```
 
 **4. Environment Configuration**
 The application uses the dotenv library to manage environment variables.
@@ -59,9 +61,10 @@ Create a file named .env in the root directory of the project and add your prefe
 
 ## Usage Instructions
 To launch the calculator's interactive REPL, run the following command from the root directory:
-    ```bash
-    python -m app.calculator_repl
-    ```
+
+```bash
+python -m app.calculator_repl
+```
 
 ### Calculating
 Enter calculations using the format: <Number> <Operator> <Number>
@@ -103,12 +106,12 @@ Type any of the following commands directly into the prompt:
 This project utilizes pytest for unit and parameterized testing, boasting 100% branch and line coverage.
 
 Run the test suite:
-    ```bash
-    pytest tests/
-    ```
+```bash
+pytest tests/
+```
 
 Run the test suite and generate a coverage report:
-    ```bash
-    pytest --cov=app tests/
-    coverage report -m
-    ```
+```bash
+pytest --cov=app tests/
+coverage report -m
+```
